@@ -1,0 +1,115 @@
+{
+  "homepage": {
+    "title": "Benvenuti al DDP",
+    "subtitle": "Il torneo più prestigioso",
+    "description": "Scopri tutto sul torneo DDP, la sua storia e come partecipare.",
+    "heroImage": "/images/hero.jpg"
+  },
+  "racconto": {
+    "title": "Il Racconto del DDP",
+    "sections": [
+      {
+        "heading": "Le Origini",
+        "content": "Il DDP nasce da un'idea rivoluzionaria di un gruppo di appassionati che volevano creare qualcosa di unico nel panorama dei tornei."
+      },
+      {
+        "heading": "La Storia",
+        "content": "Nel corso degli anni, il DDP è cresciuto diventando uno degli eventi più attesi dell'anno, con partecipanti da tutto il mondo."
+      },
+      {
+        "heading": "I Valori",
+        "content": "Fair play, rispetto e passione sono i valori fondanti del DDP, che guidano ogni edizione del torneo."
+      }
+    ]
+  },
+  "torneo": {
+    "title": "Come Funziona il Torneo",
+    "sections": [
+      {
+        "heading": "Formato",
+        "content": "Il torneo si svolge in formato eliminatoria diretta, con partite ad eliminazione fino alla finale."
+      },
+      {
+        "heading": "Regole",
+        "content": "Le regole sono stabilite dal regolamento ufficiale, disponibile per tutti i partecipanti all'iscrizione."
+      },
+      {
+        "heading": "Premi",
+        "content": "I vincitori ricevono premi prestigiosi e il riconoscimento nell'albo d'oro del DDP."
+      }
+    ]
+  },
+  "albo": {
+    "title": "Albo d'Oro",
+    "winners": [
+      {
+        "year": "2023",
+        "winner": "Vincitore 2023",
+        "description": "Descrizione del vincitore e della sua prestazione"
+      },
+      {
+        "year": "2022",
+        "winner": "Vincitore 2022",
+        "description": "Descrizione del vincitore e della sua prestazione"
+      },
+      {
+        "year": "2021",
+        "winner": "Vincitore 2021",
+        "description": "Descrizione del vincitore e della sua prestazione"
+      }
+    ]
+  },
+  "galleria": {
+    "title": "Galleria",
+    "description": "Immagini e momenti memorabili delle edizioni passate del DDP",
+    "images": [
+      {
+        "src": "/images/gallery-1.jpg",
+        "alt": "Momento del torneo 2023",
+        "caption": "Finale 2023"
+      },
+      {
+        "src": "/images/gallery-2.jpg",
+        "alt": "Premiazione",
+        "caption": "Cerimonia di premiazione"
+      },
+      {
+        "src": "/images/gallery-3.jpg",
+        "alt": "Partecipanti",
+        "caption": "I partecipanti del torneo"
+      }
+    ]
+  },
+  "iscrizione": {
+    "title": "Iscrizione",
+    "description": "Compila il form per iscriverti al prossimo torneo DDP",
+    "formFields": {
+      "nome": {
+        "label": "Nome",
+        "type": "text",
+        "required": true
+      },
+      "cognome": {
+        "label": "Cognome",
+        "type": "text",
+        "required": true
+      },
+      "email": {
+        "label": "Email",
+        "type": "email",
+        "required": true
+      },
+      "telefono": {
+        "label": "Telefono",
+        "type": "tel",
+        "required": false
+      },
+      "note": {
+        "label": "Note aggiuntive",
+        "type": "textarea",
+        "required": false
+      }
+    }
+  }
+}
+
